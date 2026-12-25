@@ -78,7 +78,7 @@ class PackageMetadata():
 
     def extract_package_data(self, path=None):
         """
-        Extract a package archive and update the attributes of this class with it's metadata values.
+        Extract a package archive and update the attributes of this class with its metadata values.
         """
         # pylint: disable=W0612
         if not path:  # pragma: no cover

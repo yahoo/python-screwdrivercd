@@ -1,6 +1,6 @@
 # Copyright 2019, Oath Inc.
 # Licensed under the terms of the Apache 2.0 license.  See the LICENSE file in the project root for terms
-"""Install rpm dependencies"""
+"""Install apt dependencies"""
 import logging
 import os
 import shutil
