@@ -30,7 +30,7 @@ class YumInstaller(Installer):
 
     def install_repo_tool(self):  # pragma: no cover - Function is OS specific
         """
-        Installer the tool needed to add repositories to the system
+        Install the tool needed to add repositories to the system
 
         Raises
         ------
@@ -51,7 +51,7 @@ class YumInstaller(Installer):
                 self.install_repo_command[0] = install_command
             else:
                 self._repo_tool_install_failed = True
-                raise FileNotFoundError('Could not find the {self.install_repo_command[0]} utility')
+                raise FileNotFoundError(f'Could not find the {self.install_repo_command[0]} utility')
 
     def add_repo(self, repo_name, repo_url):  # pragma: no cover - Function is OS specific
         """
@@ -75,7 +75,7 @@ class YumInstaller(Installer):
                 if self.print_output:
                     print(colored('Failed', 'red'), flush=True)
                 else:
-                    LOG.error('Enabling repository {repo_name!r} failed')
+                    LOG.error(f'Enabling repository {repo_name!r} failed')
             return
 
         if repo_url.startswith('disable:'):
@@ -90,7 +90,7 @@ class YumInstaller(Installer):
                 if self.print_output:
                     print(colored('Failed', 'red'), flush=True)
                 else:
-                    LOG.error('Disabling repository {repo_name!r} failed')
+                    LOG.error(f'Disabling repository {repo_name!r} failed')
             return
 
         if self.print_output:
@@ -105,7 +105,7 @@ class YumInstaller(Installer):
             if self.print_output:
                 print(colored('Failed', 'red'), flush=True)
             else:
-                LOG.error('Adding repository {repo_name!r} failed')
+                LOG.error(f'Adding repository {repo_name!r} failed')
 
     def validate_dependency(self, dependency):  # pragma: no cover - Function is OS specific
         """

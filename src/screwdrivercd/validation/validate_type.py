@@ -106,7 +106,7 @@ def validate_type():
         # update_job_status(status='FAILURE', message='Type annotation check failed')
         return rc
     if rc == 0:
-        print(colored('OK: Type validation sucessful', 'green'), flush=True)
+        print(colored('OK: Type validation successful', 'green'), flush=True)
         # update_job_status(status='SUCCESS', message='Type annotation check passed')
     else:
         print(colored('WARNING: Type check failed, enforcement is disabled, so not failing check', 'yellow'))
